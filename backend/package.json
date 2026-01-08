@@ -1,0 +1,31 @@
+{
+  "name": "backend",
+  "version": "1.0.0",
+  "description": "backend for full scale erp",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "express": "^4.21.2",
+    "jose": "^6.0.11",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.3.0",
+    "multer": "^2.0.1",
+    "uuid": "^11.1.0",
+    "zod": "^3.22.4",
+    "nodemailer": "^6.9.7",
+    "mailparser": "^3.6.5",
+    "imap": "^0.8.19"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}
